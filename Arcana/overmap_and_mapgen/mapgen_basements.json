@@ -1,7 +1,7 @@
 [
   {
     "type": "mapgen",
-    "om_terrain": [ "arcanist_basement" ],
+    "om_terrain": "arcanist_basement",
     "weight": 75,
     "object": {
       "fill_ter": "t_soil",
@@ -57,7 +57,7 @@
   },
   {
     "type": "mapgen",
-    "om_terrain": [ "arcanist_basement_2" ],
+    "om_terrain": "arcanist_basement_2",
     "weight": 100,
     "object": {
       "fill_ter": "t_soil",
@@ -108,7 +108,7 @@
   },
   {
     "type": "mapgen",
-    "om_terrain": [ "arcanist_basement_2" ],
+    "om_terrain": "arcanist_basement_2",
     "weight": 50,
     "object": {
       "fill_ter": "t_soil",
@@ -170,7 +170,7 @@
   },
   {
     "type": "mapgen",
-    "om_terrain": [ "arcanist_basement" ],
+    "om_terrain": "arcanist_basement",
     "weight": 125,
     "object": {
       "fill_ter": "t_soil",
@@ -440,7 +440,7 @@
   },
   {
     "type": "mapgen",
-    "om_terrain": [ "basement_survival" ],
+    "om_terrain": "basement_survival",
     "weight": 500,
     "object": {
       "fill_ter": "t_soil",
@@ -630,7 +630,7 @@
   },
   {
     "type": "mapgen",
-    "om_terrain": [ "cabin_strange_b" ],
+    "om_terrain": "cabin_strange_b",
     "weight": 450,
     "object": {
       "rows": [
@@ -683,7 +683,7 @@
   },
   {
     "type": "mapgen",
-    "om_terrain": [ "cathedral_b_SE" ],
+    "om_terrain": "cathedral_b_SE",
     "weight": 375,
     "object": {
       "fill_ter": "t_thconc_floor",

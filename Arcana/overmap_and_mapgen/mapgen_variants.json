@@ -67,7 +67,7 @@
   },
   {
     "type": "mapgen",
-    "om_terrain": [ "church" ],
+    "om_terrain": "church",
     "weight": 200,
     "object": {
       "fill_ter": "t_floor",
@@ -133,7 +133,7 @@
   },
   {
     "type": "mapgen",
-    "om_terrain": [ "church_1" ],
+    "om_terrain": "church_1",
     "weight": 300,
     "object": {
       "fill_ter": "t_rock_floor",
@@ -289,7 +289,7 @@
   },
   {
     "type": "mapgen",
-    "om_terrain": [ "s_bookstore" ],
+    "om_terrain": "s_bookstore",
     "weight": 100,
     "object": {
       "fill_ter": "t_floor",
@@ -395,7 +395,7 @@
   },
   {
     "type": "mapgen",
-    "om_terrain": [ "s_bookstore_1" ],
+    "om_terrain": "s_bookstore_1",
     "weight": 100,
     "object": {
       "fill_ter": "t_floor",
@@ -489,7 +489,7 @@
   },
   {
     "type": "mapgen",
-    "om_terrain": [ "s_bookstore_2" ],
+    "om_terrain": "s_bookstore_2",
     "weight": 150,
     "object": {
       "fill_ter": "t_floor",
@@ -612,7 +612,7 @@
   },
   {
     "type": "mapgen",
-    "om_terrain": [ "mortuary" ],
+    "om_terrain": "mortuary",
     "weight": 80,
     "object": {
       "fill_ter": "t_floor",
@@ -711,7 +711,7 @@
   },
   {
     "type": "mapgen",
-    "om_terrain": [ "abstorefront_1" ],
+    "om_terrain": "abstorefront_1",
     "object": {
       "fill_ter": "t_floor",
       "rows": [
@@ -804,7 +804,7 @@
   },
   {
     "type": "mapgen",
-    "om_terrain": [ "house_arcana" ],
+    "om_terrain": "house_arcana",
     "weight": 300,
     "object": {
       "fill_ter": "t_floor",
@@ -905,7 +905,7 @@
   },
   {
     "type": "mapgen",
-    "om_terrain": [ "house_arcana_roof" ],
+    "om_terrain": "house_arcana_roof",
     "weight": 300,
     "object": {
       "fill_ter": "t_open_air",
@@ -1036,7 +1036,7 @@
   },
   {
     "type": "mapgen",
-    "om_terrain": [ "house_arcana_2" ],
+    "om_terrain": "house_arcana_2",
     "weight": 300,
     "object": {
       "fill_ter": "t_floor",
@@ -1138,7 +1138,7 @@
   },
   {
     "type": "mapgen",
-    "om_terrain": [ "house_arcana_roof_2" ],
+    "om_terrain": "house_arcana_roof_2",
     "weight": 300,
     "object": {
       "fill_ter": "t_open_air",
@@ -1203,7 +1203,7 @@
   },
   {
     "type": "mapgen",
-    "om_terrain": [ "microlab_sub_station" ],
+    "om_terrain": "microlab_sub_station",
     "weight": 125,
     "object": {
       "fill_ter": "t_concrete",
@@ -1469,7 +1469,7 @@
   },
   {
     "type": "mapgen",
-    "om_terrain": [ "s_antique" ],
+    "om_terrain": "s_antique",
     "weight": 250,
     "object": {
       "fill_ter": "t_floor",
@@ -1541,7 +1541,7 @@
   },
   {
     "type": "mapgen",
-    "om_terrain": [ "museum" ],
+    "om_terrain": "museum",
     "weight": 500,
     "object": {
       "fill_ter": "t_floor",
@@ -1639,7 +1639,7 @@
   },
   {
     "type": "mapgen",
-    "om_terrain": [ "s_electronics" ],
+    "om_terrain": "s_electronics",
     "weight": 75,
     "object": {
       "fill_ter": "t_linoleum_gray",
@@ -1750,7 +1750,7 @@
   },
   {
     "type": "mapgen",
-    "om_terrain": [ "s_library" ],
+    "om_terrain": "s_library",
     "weight": 125,
     "object": {
       "fill_ter": "t_floor",
@@ -1808,7 +1808,7 @@
   },
   {
     "type": "mapgen",
-    "om_terrain": [ "s_library_1" ],
+    "om_terrain": "s_library_1",
     "weight": 125,
     "object": {
       "fill_ter": "t_floor",
@@ -1867,7 +1867,7 @@
   },
   {
     "type": "mapgen",
-    "om_terrain": [ "s_library_2" ],
+    "om_terrain": "s_library_2",
     "weight": 250,
     "object": {
       "fill_ter": "t_floor",
@@ -1928,7 +1928,7 @@
   },
   {
     "type": "mapgen",
-    "om_terrain": [ "house_library" ],
+    "om_terrain": "house_library",
     "weight": 100,
     "object": {
       "fill_ter": "t_floor",
@@ -2001,7 +2001,7 @@
   },
   {
     "type": "mapgen",
-    "om_terrain": [ [ "microlab_arcana_surface" ] ],
+    "om_terrain": "microlab_arcana_surface",
     "object": {
       "fill_ter": "t_concrete",
       "rows": [
@@ -2052,7 +2052,7 @@
   },
   {
     "type": "mapgen",
-    "om_terrain": [ "microlab_arcana_rock_connector" ],
+    "om_terrain": "microlab_arcana_rock_connector",
     "weight": 1000,
     "object": {
       "fill_ter": "t_concrete",
@@ -2087,7 +2087,7 @@
   },
   {
     "type": "mapgen",
-    "om_terrain": [ "microlab_arcana_surface_connector" ],
+    "om_terrain": "microlab_arcana_surface_connector",
     "object": {
       "fill_ter": "t_strconc_floor",
       "rows": [
@@ -2132,7 +2132,7 @@
   },
   {
     "type": "mapgen",
-    "om_terrain": [ [ "microlab_arcana_server_room" ] ],
+    "om_terrain": "microlab_arcana_server_room",
     "object": {
       "fill_ter": "t_strconc_floor",
       "rows": [
@@ -2186,7 +2186,7 @@
   },
   {
     "type": "mapgen",
-    "om_terrain": [ "arcana_warehouse_lab" ],
+    "om_terrain": "arcana_warehouse_lab",
     "weight": 500,
     "object": {
       "fill_ter": "t_thconc_floor",
@@ -2305,7 +2305,7 @@
   },
   {
     "type": "mapgen",
-    "om_terrain": [ "arcana_cave_caravan" ],
+    "om_terrain": "arcana_cave_caravan",
     "weight": 1000,
     "object": {
       "rows": [
@@ -2365,7 +2365,7 @@
   },
   {
     "type": "mapgen",
-    "om_terrain": [ "arcana_cave_caravan_underground" ],
+    "om_terrain": "arcana_cave_caravan_underground",
     "weight": 1000,
     "object": {
       "rows": [
@@ -2424,7 +2424,7 @@
   },
   {
     "type": "mapgen",
-    "om_terrain": [ "pawn" ],
+    "om_terrain": "pawn",
     "weight": 100,
     "object": {
       "fill_ter": "t_floor",
@@ -2508,7 +2508,7 @@
   },
   {
     "type": "mapgen",
-    "om_terrain": [ "pawn_1" ],
+    "om_terrain": "pawn_1",
     "weight": 100,
     "object": {
       "fill_ter": "t_floor",
@@ -2598,7 +2598,7 @@
   },
   {
     "type": "mapgen",
-    "om_terrain": [ "cave_underground" ],
+    "om_terrain": "cave_underground",
     "weight": 250,
     "object": {
       "rotation": [ 0, 3 ],
