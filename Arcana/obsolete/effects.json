@@ -35,5 +35,12 @@
     "max_duration": "10 s",
     "name": [ "Blood Effigy" ],
     "desc": [ "This is just used for Arcana mutagenic effects." ]
+  },
+  {
+    "type": "effect_type",
+    "id": "arcana_dragonblood_sacramental_heart_effect",
+    "max_duration": "10 s",
+    "name": [ "Sacramental Heart" ],
+    "desc": [ "This is just used for Arcana mutagenic effects.." ]
   }
 ]
