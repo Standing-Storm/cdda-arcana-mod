@@ -2355,5 +2355,20 @@
     "max_damage": -8,
     "effect": "attack",
     "shape": "blast"
+  },
+  {
+    "id": "arcana_dragonblooded_sacramental_heart_mutator_spell",
+    "type": "SPELL",
+    "name": { "str": "Sanguine Art", "//~": "NO_I18N" },
+    "description": { "str": "Spell to actually run the Sacramental Heart Mutator so it consumes charges", "//~": "NO_I18N" },
+    "message": "",
+    "flags": [ "SILENT", "NO_HANDS", "NO_LEGS", "RANDOM_DAMAGE" ],
+    "valid_targets": [ "self" ],
+    "affected_body_parts": [ "torso" ],
+    "effect_str": "EOC_ARCANA_SACRAMENTAL_HEART_MUTATOR",
+    "effect": "effect_on_condition",
+    "shape": "blast",
+    "base_casting_time": 0,
+    "final_casting_time": 0
   }
 ]

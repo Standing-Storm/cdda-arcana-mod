@@ -24,30 +24,10 @@
   },
   {
     "type": "effect_type",
-    "id": "arcana_dragonblood_blood_effigy_effect",
-    "max_duration": "10 s",
-    "name": [ "Blood Effigy" ],
-    "desc": [
-      "This is just used for Arcana mutagenic effects.  If you see this, that likely means DDA has bugged out in some way again."
-    ]
-  },
-  {
-    "type": "effect_type",
-    "id": "arcana_dragonblood_sacramental_heart_effect",
-    "max_duration": "10 s",
-    "name": [ "Sacramental Heart" ],
-    "desc": [
-      "This is just used for Arcana mutagenic effects.  If you see this, that likely means DDA has bugged out in some way again."
-    ]
-  },
-  {
-    "type": "effect_type",
     "id": "arcana_paragon_veilblade_effect",
     "max_duration": "10 s",
     "name": [ "Ritual Blade" ],
-    "desc": [
-      "This is just used for Arcana mutagenic effects.  If you see this, that likely means DDA has bugged out in some way again."
-    ]
+    "desc": [ "This is just used for Arcana mutagenic effects." ]
   },
   {
     "type": "effect_type",
