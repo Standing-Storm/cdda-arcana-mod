@@ -28,5 +28,12 @@
     "type": "effect_type",
     "id": "cf_sofia_notes_given",
     "//": "Effect for players, indicates that Sofia has already given the player a copy of Apprentice's Notes.  Intended to be permanent."
+  },
+  {
+    "type": "effect_type",
+    "id": "arcana_dragonblood_blood_effigy_effect",
+    "max_duration": "10 s",
+    "name": [ "Blood Effigy" ],
+    "desc": [ "This is just used for Arcana mutagenic effects." ]
   }
 ]

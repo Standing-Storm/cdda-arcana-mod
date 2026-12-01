@@ -382,11 +382,16 @@
     "healthy": -6,
     "fun": -8,
     "freezing_point": -10,
-    "use_action": {
-      "type": "consume_drug",
-      "activation_message": "You drink the blood effigy.",
-      "effects": [ { "id": "arcana_dragonblood_blood_effigy_effect", "duration": 5 } ]
-    },
+    "consumption_effect_on_conditions": [
+      {
+        "id": "EOC_ARCANA_DRAGONBLOOD_MUTAGEN",
+        "effect": [
+          { "u_message": "You feel unearthly life flow through your body.", "type": "mixed" },
+          { "u_add_trait": "ARCANA_SANGUINE_MARKS" },
+          { "u_mutate_category": "DRAGONBLOOD", "use_vitamins": false }
+        ]
+      }
+    ],
     "flags": [ "NO_INGEST", "EATEN_COLD", "NPC_SAFE", "NUTRIENT_OVERRIDE" ]
   },
   {
