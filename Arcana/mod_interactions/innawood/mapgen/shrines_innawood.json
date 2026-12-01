@@ -1,7 +1,7 @@
 [
   {
     "type": "mapgen",
-    "om_terrain": [ "shrine_anomaly_innawood" ],
+    "om_terrain": "shrine_anomaly_innawood",
     "object": {
       "rows": [
         ",,,,,,,,,,,,,,,,,,,,,,,,",
@@ -63,7 +63,7 @@
   },
   {
     "type": "mapgen",
-    "om_terrain": [ "shrine_anomaly_innawood_2" ],
+    "om_terrain": "shrine_anomaly_innawood_2",
     "object": {
       "rows": [
         "                        ",
@@ -131,7 +131,7 @@
   },
   {
     "type": "mapgen",
-    "om_terrain": [ "shrine_anomaly_innawood_3" ],
+    "om_terrain": "shrine_anomaly_innawood_3",
     "object": {
       "rows": [
         ",,====================,,",

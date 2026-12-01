@@ -1,7 +1,7 @@
 [
   {
     "type": "mapgen",
-    "om_terrain": [ "Survivor_Encampment" ],
+    "om_terrain": "Survivor_Encampment",
     "weight": 250,
     "object": {
       "rows": [

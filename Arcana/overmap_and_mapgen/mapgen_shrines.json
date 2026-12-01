@@ -1,7 +1,7 @@
 [
   {
     "type": "mapgen",
-    "om_terrain": [ "shrine_anomaly" ],
+    "om_terrain": "shrine_anomaly",
     "object": {
       "rows": [
         ",,,,,,,,,,,,,,,,,,,,,,,,",
@@ -50,7 +50,7 @@
   },
   {
     "type": "mapgen",
-    "om_terrain": [ "shrine_anomaly_roof" ],
+    "om_terrain": "shrine_anomaly_roof",
     "object": {
       "fill_ter": "t_open_air",
       "rows": [
@@ -85,7 +85,7 @@
   },
   {
     "type": "mapgen",
-    "om_terrain": [ "shrine_anomaly_2" ],
+    "om_terrain": "shrine_anomaly_2",
     "object": {
       "rows": [
         "                        ",
@@ -147,7 +147,7 @@
   },
   {
     "type": "mapgen",
-    "om_terrain": [ "shrine_anomaly_2_roof" ],
+    "om_terrain": "shrine_anomaly_2_roof",
     "object": {
       "fill_ter": "t_open_air",
       "rows": [
@@ -182,7 +182,7 @@
   },
   {
     "type": "mapgen",
-    "om_terrain": [ "shrine_anomaly_3" ],
+    "om_terrain": "shrine_anomaly_3",
     "object": {
       "rows": [
         ",,====================,,",
@@ -241,7 +241,7 @@
   },
   {
     "type": "mapgen",
-    "om_terrain": [ "shrine_anomaly_3_roof" ],
+    "om_terrain": "shrine_anomaly_3_roof",
     "object": {
       "fill_ter": "t_open_air",
       "rows": [
@@ -276,7 +276,7 @@
   },
   {
     "type": "mapgen",
-    "om_terrain": [ "shrine_anomaly_flesh_1" ],
+    "om_terrain": "shrine_anomaly_flesh_1",
     "object": {
       "rows": [
         "                        ",
@@ -330,7 +330,7 @@
   },
   {
     "type": "mapgen",
-    "om_terrain": [ "shrine_anomaly_flesh_1_roof" ],
+    "om_terrain": "shrine_anomaly_flesh_1_roof",
     "object": {
       "fill_ter": "t_open_air",
       "rows": [
@@ -364,7 +364,7 @@
   },
   {
     "type": "mapgen",
-    "om_terrain": [ "shrine_anomaly_flesh_2" ],
+    "om_terrain": "shrine_anomaly_flesh_2",
     "object": {
       "rows": [
         "       ||||  ||||       ",
@@ -413,7 +413,7 @@
   },
   {
     "type": "mapgen",
-    "om_terrain": [ "shrine_anomaly_flesh_2_roof" ],
+    "om_terrain": "shrine_anomaly_flesh_2_roof",
     "object": {
       "fill_ter": "t_open_air",
       "rows": [
@@ -448,7 +448,7 @@
   },
   {
     "type": "mapgen",
-    "om_terrain": [ "shrine_anomaly_wild_1" ],
+    "om_terrain": "shrine_anomaly_wild_1",
     "weight": 300,
     "object": {
       "rows": [

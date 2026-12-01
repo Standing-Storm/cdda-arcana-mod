@@ -1,7 +1,7 @@
 [
   {
     "type": "mapgen",
-    "om_terrain": [ "island_temple_roof" ],
+    "om_terrain": "island_temple_roof",
     "object": {
       "fill_ter": "t_open_air",
       "rows": [
@@ -35,7 +35,7 @@
   },
   {
     "type": "mapgen",
-    "om_terrain": [ "island_temple_1" ],
+    "om_terrain": "island_temple_1",
     "object": {
       "rows": [
         ",,,,,,,,,,,,,,,,,,,~~~~,",
@@ -153,7 +153,7 @@
   },
   {
     "type": "mapgen",
-    "om_terrain": [ "island_temple_subbasement_1" ],
+    "om_terrain": "island_temple_subbasement_1",
     "object": {
       "fill_ter": "t_rock",
       "rows": [
@@ -210,7 +210,7 @@
   },
   {
     "type": "mapgen",
-    "om_terrain": [ "island_temple_subbasement_2" ],
+    "om_terrain": "island_temple_subbasement_2",
     "object": {
       "fill_ter": "t_rock",
       "rows": [
@@ -260,7 +260,7 @@
   },
   {
     "type": "mapgen",
-    "om_terrain": [ "island_temple_subbasement_3" ],
+    "om_terrain": "island_temple_subbasement_3",
     "object": {
       "fill_ter": "t_rock",
       "rows": [
@@ -301,7 +301,7 @@
   },
   {
     "type": "mapgen",
-    "om_terrain": [ "island_temple_subbasement_4" ],
+    "om_terrain": "island_temple_subbasement_4",
     "object": {
       "fill_ter": "t_rock",
       "rows": [

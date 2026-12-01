@@ -1,8 +1,7 @@
 [
   {
     "type": "mapgen",
-    
-    "om_terrain": [ "new_anomaly_1" ],
+    "om_terrain": "new_anomaly_1",
     "weight": 300,
     "object": {
       "rows": [
@@ -38,8 +37,7 @@
   },
   {
     "type": "mapgen",
-    
-    "om_terrain": [ "new_anomaly_2" ],
+    "om_terrain": "new_anomaly_2",
     "weight": 300,
     "object": {
       "rows": [
@@ -76,8 +74,7 @@
   },
   {
     "type": "mapgen",
-    
-    "om_terrain": [ "new_anomaly_t" ],
+    "om_terrain": "new_anomaly_t",
     "weight": 300,
     "object": {
       "rows": [
@@ -114,8 +111,7 @@
   },
   {
     "type": "mapgen",
-    
-    "om_terrain": [ "new_anomaly_w" ],
+    "om_terrain": "new_anomaly_w",
     "weight": 300,
     "object": {
       "rows": [
