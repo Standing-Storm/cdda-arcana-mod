@@ -39,7 +39,7 @@
     "id": "arcana_pattern_scroll_learning_equation",
     "type": "jmath_function",
     "num_args": 0,
-    "return": "u_skill('arcana_casting_skill') + ( rng(-5,5) + rng(-5,5) ) + min( ( ( u_val('intelligence') - 10) / 4 ), 0) + u_has_proficiency('prof_arcana_pattern_sorcery') + (u_has_proficiency('prof_arcana_pattern_sorcery_master') * 2)"
+    "return": "u_skill('arcana_casting_skill') + (u_skill('magic') / 3) + ( rng(-5,5) + rng(-5,5) ) + min( ( ( u_val('intelligence') - 10) / 4 ), 0) + u_has_proficiency('prof_arcana_pattern_sorcery') + (u_has_proficiency('prof_arcana_pattern_sorcery_master') * 2)"
   },
   {
     "id": "arcana_pattern_scroll_difficulty_adjustments_air",
