@@ -20,7 +20,9 @@
       "arcanist_scholar",
       "arcanist_dragonblood_aspirant",
       "arcanist_shrike",
-      "arcanist_mendicant"
+      "arcanist_mendicant",
+      "arcanist_operator",
+      "arcanist_purifier"
     ],
     "traits": [ "MARTIAL_ARTS_SANGUINE", "MARTIAL_ARTS_CF" ]
   },
@@ -48,7 +50,9 @@
       "arcanist_scribe",
       "arcanist_dragonblood_aspirant",
       "arcanist_shrike",
-      "arcanist_mendicant"
+      "arcanist_mendicant",
+      "arcanist_operator",
+      "arcanist_purifier"
     ],
     "traits": [ "MARTIAL_ARTS_SANGUINE", "MARTIAL_ARTS_CF" ],
     "flags": [ "CITY_START", "LONE_START" ]
@@ -77,7 +81,9 @@
         "arcanist_magehunter",
         "arcanist_dark_priest",
         "arcanist_summoner_apprentice",
-        "arcanist_summoner_journeyman"
+        "arcanist_summoner_journeyman",
+        "arcanist_operator",
+        "arcanist_purifier"
       ],
       "traits": [ "MARTIAL_ARTS_SANGUINE", "MARTIAL_ARTS_CF" ]
     }
@@ -103,7 +109,9 @@
         "arcanist_dark_priest",
         "arcanist_dragonblood_aspirant",
         "arcanist_shrike",
-        "arcanist_mendicant"
+        "arcanist_mendicant",
+        "arcanist_operator",
+        "arcanist_purifier"
       ],
       "traits": [ "MARTIAL_ARTS_SANGUINE", "MARTIAL_ARTS_CF" ]
     }
@@ -120,7 +128,9 @@
         "arcanist_dark_priest",
         "arcanist_dragonblood_aspirant",
         "arcanist_shrike",
-        "arcanist_mendicant"
+        "arcanist_mendicant",
+        "arcanist_operator",
+        "arcanist_purifier"
       ],
       "traits": [ "MARTIAL_ARTS_SANGUINE", "MARTIAL_ARTS_CF" ]
     }
@@ -190,7 +200,9 @@
         "arcanist_dark_priest",
         "arcanist_dragonblood_aspirant",
         "arcanist_shrike",
-        "arcanist_mendicant"
+        "arcanist_mendicant",
+        "arcanist_operator",
+        "arcanist_purifier"
       ],
       "traits": [ "MARTIAL_ARTS_SANGUINE", "MARTIAL_ARTS_CF" ]
     }
@@ -210,7 +222,9 @@
         "arcanist_scholar",
         "arcanist_dragonblood_aspirant",
         "arcanist_shrike",
-        "arcanist_mendicant"
+        "arcanist_mendicant",
+        "arcanist_operator",
+        "arcanist_purifier"
       ],
       "traits": [ "MARTIAL_ARTS_SANGUINE", "MARTIAL_ARTS_CF" ]
     }
