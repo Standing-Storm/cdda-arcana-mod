@@ -207,7 +207,7 @@
   {
     "id": "mon_stag_green_forest_king",
     "type": "MONSTER",
-    "name": { "str_sp": "green hart" },
+    "name": { "str_sp": "verdant hart" },
     "description": "An enormous stag with a body made of wood and vines, crowned with multiple sets of many-pronged antlers.  Its luminous green eyes are set in a strangely human-like face.",
     "default_faction": "the_green",
     "categories": [ "CLASSIC" ],
