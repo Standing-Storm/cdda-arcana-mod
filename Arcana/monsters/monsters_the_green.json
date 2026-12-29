@@ -203,5 +203,84 @@
     ],
     "death_function": { "corpse_type": "NO_CORPSE", "message": "The %s collapses into a massive pile of brambles and moss." },
     "death_drops": "thornbear_drops"
+  },
+  {
+    "id": "mon_stag_green_forest_king",
+    "type": "MONSTER",
+    "name": { "str_sp": "verdant hart" },
+    "description": "An enormous stag with a body made of wood and vines, crowned with multiple sets of many-pronged antlers.  Its luminous green eyes are set in a strangely human-like face.",
+    "default_faction": "the_green",
+    "categories": [ "CLASSIC" ],
+    "species": [ "FOREST_ELEMENTAL" ],
+    "bodytype": "horse",
+    "volume": "675 L",
+    "weight": "675 kg",
+    "hp": 590,
+    "speed": 130,
+    "material": [ "veggy" ],
+    "symbol": "K",
+    "color": "green",
+    "aggression": 5,
+    "morale": 120,
+    "aggro_character": false,
+    "melee_skill": 7,
+    "melee_dice": 2,
+    "melee_dice_sides": 8,
+    "melee_damage": [ { "damage_type": "cut", "amount": 8 } ],
+    "special_attacks": [
+      { "id": "mutant_antler", "cooldown": 2 },
+      {
+        "id": "mutant_hoof",
+        "effects_require_dmg": false,
+        "cooldown": 2,
+        "effects": [ { "id": "effect_arcana_briarwitchery_entangled", "duration": 15 } ]
+      },
+      {
+        "id": "mon_stag_green_forest_king_veggrasp_spell",
+        "type": "spell",
+        "spell_data": { "id": "druid_veggrasp_monster", "min_level": 10 },
+        "cooldown": 35,
+        "condition": {
+          "and": [ "npc_is_outside", { "u_is_on_terrain_with_flag": "DIGGABLE" }, { "npc_is_on_terrain_with_flag": "DIGGABLE" } ]
+        },
+        "monster_message": "%1$s rears and roots burst from the ground!"
+      },
+      {
+        "id": "mon_stag_green_forest_king_zombie_rot_spell",
+        "type": "spell",
+        "spell_data": { "id": "stag_green_forest_king_zombie_decay_spell", "min_level": 10 },
+        "cooldown": 50,
+        "condition": {
+          "and": [
+            "npc_is_outside",
+            { "and": [ { "u_is_on_terrain_with_flag": "DIGGABLE" }, { "npc_is_on_terrain_with_flag": "DIGGABLE" } ] },
+            { "not": { "u_near_om_location": "road", "range": 2 } },
+            { "npc_has_species": "ZOMBIE" }
+          ]
+        },
+        "monster_message": "%1$s's viridian eyes blaze as it stares at the walking dead!"
+      }
+    ],
+    "regenerates": 5,
+    "dodge": 1,
+    "vision_day": 45,
+    "vision_night": 20,
+    "mountable_weight_ratio": 0.35,
+    "anger_triggers": [ "FRIEND_DIED", "PLAYER_CLOSE", "FRIEND_ATTACKED", "HURT", "FIRE" ],
+    "placate_triggers": [ "PLAYER_WEAK" ],
+    "death_function": { "corpse_type": "NO_CORPSE", "message": "The %s collapses into a massive pile of splinters." },
+    "flags": [
+      "SEES",
+      "HEARS",
+      "SMELLS",
+      "HAS_MIND",
+      "PATH_AVOID_DANGER",
+      "DESTROYS",
+      "NO_BREATHE",
+      "BASHES",
+      "PATH_AVOID_FIRE",
+      "STUN_IMMUNE"
+    ],
+    "armor": { "bash": 30, "stab": 50, "cut": 10, "bullet": 75, "electric": 50, "heat": -40 }
   }
 ]
